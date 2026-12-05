@@ -42,18 +42,16 @@ Selected training and credentials include:
 
 ## Portfolio Projects
 
-I am developing practical projects and documenting each one with its objectives, implementation steps, screenshots where appropriate, and lessons learned.
-
-| Project area | Planned work |
+| Project area | Status and work |
 |---|---|
-| Computer Science | Programming exercises and foundational software projects |
-| IT Support | Troubleshooting guides, support scenarios, and documentation |
-| Data Analytics | Spreadsheet analysis, data cleaning, and reporting |
-| SQL | Relational database exercises and queries |
-| Microsoft Azure | Cloud fundamentals and guided lab exercises |
-| AWS | Cloud fundamentals and guided lab exercises |
-| Cybersecurity | Security concepts, awareness, and defensive learning exercises |
-| Digital Records | Filing, data quality, and records-management workflows |
+| IT Support | [IT Support Knowledge Base](it-support-knowledge-base/) — troubleshooting guides and incident documentation (in progress) |
+| Computer Science | Programming exercises and foundational software projects (planned) |
+| Data Analytics | Spreadsheet analysis, data cleaning, and reporting (planned) |
+| SQL | Relational database exercises and queries (planned) |
+| Microsoft Azure | Cloud fundamentals and guided lab exercises (planned) |
+| AWS | Cloud fundamentals and guided lab exercises (planned) |
+| Cybersecurity | Security concepts, awareness, and defensive learning exercises (planned) |
+| Digital Records | Filing, data quality, and records-management workflows (planned) |
 
 ## Current Learning Focus
 
