@@ -1,29 +1,26 @@
 # Athenkosi Gqola
 
-**Computer Science Student | IT Support | Cloud Computing | Data Analytics | Cybersecurity | Artificial Intelligence**
+**Computer Science Student | IT Operations | Cybersecurity GRC | Data Management | Cloud Computing | AI**
 
-I am a Bachelor of Science in Computer Science student at the University of the People, building practical skills in technology, software, cloud infrastructure, data management, and digital operations.
+I am developing practical capability across IT operations, cybersecurity governance, risk and compliance (GRC), data management, cloud computing and AI-assisted business processes.
 
-My background includes security operations, online administration, data collection, records management, and ongoing technical training. I use this portfolio to document what I learn, demonstrate practical projects, and develop evidence of my technical capabilities.
+My background includes security operations, online administration, data collection and records-related work. I use this portfolio to document practical projects and distinguish verified experience, completed training, simulated exercises and skills still under development.
 
-## Areas of Interest
+## Professional Focus
 
-- Computer Science and software development
-- IT support and help desk operations
-- Cloud computing, particularly Microsoft Azure and AWS
-- Data analytics, Excel, and SQL
-- Cybersecurity and information security
-- Artificial intelligence and responsible AI use
-- Data capture, records management, and digital operations
+- Entry-level IT support and service desk operations
+- Cybersecurity Governance, Risk and Compliance (GRC)
+- IT compliance and information security documentation
+- Data administration, data quality, Excel and SQL
+- Microsoft Azure and cloud fundamentals
+- PowerShell, AI-assisted workflows and automation
 
 ## Education
 
 - Bachelor of Science in Computer Science — University of the People (in progress)
 - National Senior Certificate — 2017
 
-## Professional Development
-
-Selected training and credentials include:
+## Selected Professional Development
 
 - Google IT Support Professional Certificate
 - Microsoft Cloud Support Associate Professional Certificate
@@ -35,38 +32,47 @@ Selected training and credentials include:
 - ISO/IEC 27001:2022 Information Security Associate — SkillFront
 - ISO/IEC 20000 IT Service Management Associate — SkillFront
 - Practical Help Desk — TCM Security
-- Computer Literacy
 - Data Management and Entry
 - Office Filing Systems
 - POPIA and Data Protection Compliance
 
+Credential titles and issuers are recorded as supplied. Course completion is not represented as a vendor certification unless the issuer confirms that status.
+
 ## Portfolio Projects
 
-| Project area | Status and work |
+| Project area | Evidence |
 |---|---|
-| IT Support | [IT Support Knowledge Base](it-support-knowledge-base/) — troubleshooting guides and incident documentation (in progress) |
-| Computer Science | Programming exercises and foundational software projects (planned) |
-| Data Analytics | Spreadsheet analysis, data cleaning, and reporting (planned) |
-| SQL | Relational database exercises and queries (planned) |
-| Microsoft Azure | Cloud fundamentals and guided lab exercises (planned) |
-| AWS | Cloud fundamentals and guided lab exercises (planned) |
-| Cybersecurity | Security concepts, awareness, and defensive learning exercises (planned) |
-| Digital Records | Filing, data quality, and records-management workflows (planned) |
+| Cybersecurity GRC | [Sample ISMS Risk Assessment](cybersecurity-grc/) — synthetic risk register, illustrative ISO/IEC 27001:2022 control mapping, risk methodology and internal review checklist |
+| IT Support | [IT Support Knowledge Base](it-support-knowledge-base/) — troubleshooting guides and simulated incident documentation |
+| Windows Administration | [Windows System Administration](windows-system-administration/) — administration guide and planned practical exercises |
+| Data Administration | Planned — data cleaning, validation, data quality and reporting using synthetic/public data |
+| SQL | Planned — relational database exercises and queries |
+| Microsoft Azure | Planned — cloud fundamentals and guided labs |
+| Automation and AI | Planned — PowerShell and responsible AI-assisted workflow exercises |
+
+## Evidence and Integrity
+
+- Simulated cases are labelled as simulations, not workplace experience.
+- Planned work is not presented as completed.
+- A guide demonstrates documented learning; practical proficiency requires personally performing and verifying the exercise.
+- Synthetic or public data is used. Confidential employer, customer or personal information is excluded.
+- No audit opinion, certification or organisational compliance status is claimed.
 
 ## Current Learning Focus
 
-- Strengthening computer science fundamentals
-- Building practical IT support capability
-- Studying cloud fundamentals and administration
-- Developing data analysis and SQL skills
-- Documenting projects in a clear, reproducible way
+- Cybersecurity GRC: risk assessment, control mapping and audit evidence
+- IT operations: incident handling and service documentation
+- Data management: data quality, Excel and SQL
+- Cloud: Microsoft Azure fundamentals and administration
+- Automation: PowerShell and AI-assisted workflows
 
 ## Career Direction
 
-I am working toward entry-level opportunities in IT support, cloud support, data administration, and technology operations. My longer-term learning direction is cloud engineering and solution architecture.
+I am building toward entry-level opportunities in IT support, IT administration, cybersecurity GRC, IT compliance, data administration and business operations. My longer-term technical direction includes cloud and infrastructure engineering.
 
-## Working Principles
+## Professional Links
+
+- GitHub profile: https://github.com/Eugilion
+- Notion portfolio: [Athenkosi Gqola — Professional Portfolio](https://app.notion.com/p/42dbf2a3c5c6818baf94cb76548311f7)
 
 **Learn. Build. Document. Improve.**
-
-This portfolio is a work in progress. Projects will be added as they are completed, with clear notes distinguishing completed work from exercises and planned work.
