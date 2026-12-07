@@ -1,0 +1,14 @@
+Control Reference,Control Theme,Why It May Be Relevant,Example Evidence to Request,Mapping Status
+A.5.15,Access control,Access to information and assets should be controlled,Access control policy and access rules,Illustrative
+A.5.16,Identity management,Identities should be managed through their lifecycle,Joiner mover leaver procedure and identity register,Illustrative
+A.5.17,Authentication information,Authentication information needs controlled allocation and handling,Authentication policy and user guidance,Illustrative
+A.5.19,Information security in supplier relationships,Supplier-related risks need to be managed,Supplier security requirements and due diligence,Illustrative
+A.5.23,Information security for use of cloud services,Cloud service use and responsibilities need governance,Cloud service register and shared responsibility assessment,Illustrative
+A.5.24,Information security incident management planning and preparation,Incident response responsibilities and preparation should be defined,Incident response procedure and contact list,Illustrative
+A.5.30,ICT readiness for business continuity,ICT readiness should support continuity objectives,Recovery requirements and test records,Illustrative
+A.8.8,Management of technical vulnerabilities,Technical vulnerabilities need timely assessment and treatment,Vulnerability and patch management records,Illustrative
+A.8.13,Information backup,Backups should support recovery objectives,Backup policy and restoration test results,Illustrative
+A.8.15,Logging,Relevant activities should be logged,Logging configuration and retention settings,Illustrative
+A.8.16,Monitoring activities,Networks systems and applications should be monitored,Monitoring procedures and alert review records,Illustrative
+A.8.24,Use of cryptography,Cryptographic controls should be applied where appropriate,Encryption requirements and configuration evidence,Illustrative
+A.8.32,Change management,Changes should be managed in a controlled manner,Change requests approvals and test evidence,Illustrative
