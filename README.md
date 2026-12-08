@@ -45,7 +45,7 @@ Credential titles and issuers are recorded as supplied. Course completion is not
 | Cybersecurity GRC | [Sample ISMS Risk Assessment](cybersecurity-grc/) — synthetic risk register, illustrative ISO/IEC 27001:2022 control mapping, risk methodology and internal review checklist |
 | IT Support | [IT Support Knowledge Base](it-support-knowledge-base/) — troubleshooting guides and simulated incident documentation |
 | Windows Administration | [Windows System Administration](windows-system-administration/) — administration guide and planned practical exercises |
-| Data Administration | Planned — data cleaning, validation, data quality and reporting using synthetic/public data |
+| Data Administration | [Excel Data Administration & Quality Control](excel-data-administration/) — synthetic order register, validation, exception log, data dictionary and reporting |
 | SQL | Planned — relational database exercises and queries |
 | Microsoft Azure | Planned — cloud fundamentals and guided labs |
 | Automation and AI | Planned — PowerShell and responsible AI-assisted workflow exercises |
@@ -72,7 +72,7 @@ I am building toward entry-level opportunities in IT support, IT administration,
 
 ## Professional Links
 
-- GitHub profile: https://github.com/Eugilion
+- GitHub profile: https://github.com/athenkosi-gqola-sa
 - Notion portfolio: [Athenkosi Gqola — Professional Portfolio](https://app.notion.com/p/42dbf2a3c5c6818baf94cb76548311f7)
 
 **Learn. Build. Document. Improve.**
