@@ -1,0 +1,3 @@
+Record_ID,Record_Title,Category,Record_Date,Owner_or_Department,Storage_Location,Access_Class,Retention_Review_Date,Status,Last_Reviewed
+REC-2026-001,Example purchase order,Procurement,2026-01-15,Administration,Procurement/2026,Internal,2027-01-15,Active,2026-01-16
+REC-2026-002,Example meeting minutes,Governance,2026-01-20,Operations,Meetings/2026,Internal,2027-01-20,Active,2026-01-21
