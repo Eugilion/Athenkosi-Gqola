@@ -1,0 +1,3 @@
+Request_ID,Request_Date,Department,Item_or_Service,Quantity,Requested_By,Approval_Status,Quotation_Status,Order_Reference,Delivery_Status,Expected_Delivery,Notes
+PR-001,2026-01-15,Administration,A4 paper,10 reams,Office Coordinator,Pending,Not Requested,,Not Ordered,2026-01-25,Example record only
+PR-002,2026-01-16,Operations,Printer toner,2 units,Operations Assistant,Approved,Received,PO-EX-002,Awaiting Delivery,2026-01-28,Example record only
