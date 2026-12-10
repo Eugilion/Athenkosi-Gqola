@@ -40,6 +40,8 @@ Credential titles and issuers are recorded as supplied. Course completion is not
 
 ## Portfolio Projects
 
+**Administration & Data Management portfolio:** [Project hub](administration-data-management/README.md) — records management, virtual assistant operations and office operations templates, alongside the existing Excel data administration project.
+
 | Project area | Evidence |
 |---|---|
 | Cybersecurity GRC | [Sample ISMS Risk Assessment](cybersecurity-grc/) — synthetic risk register, illustrative ISO/IEC 27001:2022 control mapping, risk methodology and internal review checklist |
