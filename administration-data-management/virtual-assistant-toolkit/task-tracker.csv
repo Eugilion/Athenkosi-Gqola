@@ -1,0 +1,3 @@
+Task_ID,Task_Title,Client_or_Project,Priority,Owner,Date_Received,Due_Date,Status,Next_Action,Last_Updated
+TASK-001,Prepare weekly status summary,Demo Client,High,Virtual Assistant,2026-01-12,2026-01-14,Not Started,Collect approved updates,2026-01-12
+TASK-002,Confirm meeting availability,Demo Client,Medium,Virtual Assistant,2026-01-12,2026-01-15,In Progress,Send proposed time slots,2026-01-13
