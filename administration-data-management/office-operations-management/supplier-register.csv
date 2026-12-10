@@ -1,0 +1,3 @@
+Supplier_ID,Supplier_Name,Service_Category,Contact_Person_Role,Email,Telephone,Status,Last_Review_Date,Notes
+SUP-001,Example Office Supplies,Stationery,Sales Desk,sales@example.invalid,+27000000001,Active,2026-01-15,Fictional supplier record
+SUP-002,Example IT Services,IT Equipment,Service Desk,service@example.invalid,+27000000002,Under Review,2026-01-15,Fictional supplier record
