@@ -1,0 +1,6 @@
+Record_ID,Record_Title,Category,Record_Date,Owner_or_Department,Storage_Location,Access_Class,Retention_Review_Date,Status,Last_Reviewed
+REC-2026-001,Quarterly supplier review,Procurement,2026-10-02,Administration,05-Suppliers/Quotations/2026,Internal,2027-10-02,Active,2026-10-03
+REC-2026-002,Operations team meeting minutes,Governance,2026-10-05,Operations,01-Governance/Meeting-Minutes/2026,Internal,2027-10-05,Active,2026-10-06
+REC-2026-003,Office stationery purchase order,Finance,2026-10-08,Administration,02-Finance/Purchase-Orders/2026,Internal,2027-10-08,Active,2026-10-08
+REC-2026-004,Standard operating procedure review,Operations,2026-10-12,Operations,04-Operations/Procedures/2026,Internal,2027-10-12,Under Review,2026-10-13
+REC-2026-005,Recruitment process checklist,Human Resources,2026-10-15,Human Resources,03-Human-Resources/Recruitment/2026,Confidential,2027-10-15,Active,2026-10-16
