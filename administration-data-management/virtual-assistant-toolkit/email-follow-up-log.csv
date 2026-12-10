@@ -1,0 +1,3 @@
+Email_ID,Date_Received,Sender_or_Organisation,Subject,Category,Action_Required,Follow_Up_Date,Status,Notes
+MAIL-001,2026-01-12,Example Supplier,Quotation request,Procurement,Review quotation,2026-01-14,Pending,Example record only
+MAIL-002,2026-01-13,Demo Client,Meeting confirmation,Scheduling,Confirm attendance,2026-01-14,In Progress,Example record only
