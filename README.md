@@ -73,7 +73,7 @@ The full credential register, including issuers and dates, is maintained in the 
 | Data Administration | [Excel Data Administration & Quality Control](excel-data-administration/) — synthetic 100-row workbook, validation, exception log, data dictionary and reporting |
 | Digital Administration | [Administration & Data Management hub](administration-data-management/) — records management, virtual assistant and office operations starter materials; practical walkthroughs pending |
 | Cybersecurity GRC | [Sample ISMS Risk Assessment](cybersecurity-grc/) — educational simulation using fictional data |
-| Microsoft Azure | Azure fundamentals and guided labs are in development; no Azure deployment is claimed yet. The Cloud Resume Challenge is being prepared as the flagship cloud project. |
+| Microsoft Azure | [Azure Cloud Resume Challenge](cloud-resume-challenge/) — responsive CV frontend published; Azure hosting, API, database, infrastructure as code and CI/CD remain planned stages. |
 
 ## Evidence and integrity
 
